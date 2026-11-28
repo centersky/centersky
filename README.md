@@ -16,7 +16,7 @@
 I build modern, user-friendly websites and apps with a focus on both functionality and design.
 Right now I'm diving into **cyber security**: pentesting basics, CTFs and building my own tools.
 
-- 🔭 Working on: **[AI projects]**
+- 🔭 Working on: **AI projects**
 - 🌱 Learning: **web security, networking, Linux**
 - 🥊 Fun fact: I train MMA
 - 📫 Contact: via Discord
