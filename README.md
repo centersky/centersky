@@ -17,12 +17,12 @@
 
 ### 👨‍💻 About me
 I build modern, user-friendly websites and apps with a focus on both functionality and design.
-Right now I'm diving into **cyber security**: pentesting basics, CTFs and building my own tools.
+Right now I'm diving into **AI MARKETING**: pentesting basics, CTFs and building my own tools.
 
 - 🔭 Working on: **AI projects**
 - 🌱 Learning: **web security, networking, Linux**
 - 🥊 Fun fact: I train MMA and Jiu Jitsu
-- 📫 Contact: Discord **TVOJE_MENO_NA_DISCORDE**
+- 📫 Contact: Discord **seco.e**
 
 ### 🛠️ Tech stack
 <p>
