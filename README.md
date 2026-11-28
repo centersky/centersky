@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:000000&height=220&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Jacob&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%26%20Designer%20%7C%20Cyber%20Security&descAlignY=58&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c6ff&height=220&section=header&text=Hi%2C%20I%20am%20Jacob&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20and%20Designer%20-%20Cyber%20Security&descAlignY=58&descSize=18" alt="header" />
 </div>
 
 <p align="center">
@@ -22,7 +22,7 @@ Right now I'm diving into **cyber security**: pentesting basics, CTFs and buildi
 - 🔭 Working on: **AI projects**
 - 🌱 Learning: **web security, networking, Linux**
 - 🥊 Fun fact: I train MMA and Jiu Jitsu
-- 📫 Contact: Discord **YOUR_DISCORD_NAME**
+- 📫 Contact: Discord **TVOJE_MENO_NA_DISCORDE**
 
 ### 🛠️ Tech stack
 <p>
@@ -36,14 +36,24 @@ Right now I'm diving into **cyber security**: pentesting basics, CTFs and buildi
 | **AICHATINGBOT** | AI bot for chatting | PHP, MySQL, Python, JS | 🔒 Private |
 
 ### 🔐 Cyber Security
-- TryHackMe / HackTheBox
-- CTFs
-- Web Security
-- App Security
+<p>
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+  <img src="https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="HackTheBox" />
+  <img src="https://img.shields.io/badge/CTFs-0e75b6?style=for-the-badge" alt="CTFs" />
+  <img src="https://img.shields.io/badge/Web%20Security-red?style=for-the-badge" alt="Web Security" />
+  <img src="https://img.shields.io/badge/App%20Security-orange?style=for-the-badge" alt="App Security" />
+</p>
 
 ### 📊 GitHub stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=centersky&layout=compact&hide_border=true" alt="top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=centersky&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=centersky&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=centersky&theme=tokyonight&hide_border=true" alt="streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=centersky&theme=tokyo-night&hide_border=true" alt="activity graph" />
 </p>
 
 ### 🌐 Connect
@@ -55,5 +65,5 @@ Right now I'm diving into **cyber security**: pentesting basics, CTFs and buildi
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0e75b6&height=120&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0e75b6&height=120&section=footer" alt="footer" />
 </div>
