@@ -18,7 +18,7 @@ Right now I'm diving into **cyber security**: pentesting basics, CTFs and buildi
 
 - 🔭 Working on: **AI projects**
 - 🌱 Learning: **web security, networking, Linux**
-- 🥊 Fun fact: I train MMA
+- 🥊 Fun fact: I train MMA AND JIU JITSU xd
 - 📫 Contact: via Discord
 
 ### 🛠️ Tech stack
@@ -27,9 +27,9 @@ Right now I'm diving into **cyber security**: pentesting basics, CTFs and buildi
 </p>
 
 ### 🚀 Featured projects
-| Project | What it does | Stack |
+| Project | What it does | Stack | Share |
 |---|---|---|
-| [**AICHATINGBOT-1**] | AI BOT FOR CHATING | PHP, MySQL, Python, JS | NOW ONLY PRIVATE ! |
+| **AICHATINGBOT** | AI BOT FOR CHATING | PHP, MySQL, Python, JS | NOW ONLY PRIVATE ! |
 
 ### 🔐 Cyber Security
 - TryHackMe / HackTheBox
