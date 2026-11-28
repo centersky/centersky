@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm centersky</h1>
+<h1 align="center">Hi 👋, I'm Jacob</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0E75B6&center=true&vCenter=true&width=500&lines=Developer+%26+Designer;Learning+Cyber+Security;Building+modern+web+apps" alt="Typing SVG" />
@@ -16,10 +16,10 @@
 I build modern, user-friendly websites and apps with a focus on both functionality and design.
 Right now I'm diving into **cyber security**: pentesting basics, CTFs and building my own tools.
 
-- 🔭 Working on: **[name of your cyber project]**
+- 🔭 Working on: **[AI projects]**
 - 🌱 Learning: **web security, networking, Linux**
 - 🥊 Fun fact: I train MMA
-- 📫 Contact: via [LinkedIn / website] 
+- 📫 Contact: via Discord
 
 ### 🛠️ Tech stack
 <p>
@@ -29,13 +29,13 @@ Right now I'm diving into **cyber security**: pentesting basics, CTFs and buildi
 ### 🚀 Featured projects
 | Project | What it does | Stack |
 |---|---|---|
-| [**project-1**](https://github.com/centersky/project-1) | One-line description | PHP, MySQL |
-| [**project-2**](https://github.com/centersky/project-2) | One-line description | Python |
-| [**project-3**](https://github.com/centersky/project-3) | One-line description | HTML/CSS/JS |
+| [**AICHATINGBOT-1**](https://github.com/centersky/project-1) | AI BOT FOR CHATING | PHP, MySQL, Python, JS |
 
 ### 🔐 Cyber Security
-- TryHackMe / HackTheBox: [link to your profile]
-- CTF write-ups: [link]
+- TryHackMe / HackTheBox
+- CTFS
+- WEB Security
+- APP Security
 
 ### 📊 GitHub stats
 <p>
