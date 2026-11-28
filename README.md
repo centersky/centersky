@@ -1,13 +1,16 @@
-<h1 align="center">Hi 👋, I'm Jacob</h1>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:000000&height=220&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Jacob&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%26%20Designer%20%7C%20Cyber%20Security&descAlignY=58&descSize=18" alt="header" />
+</div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0E75B6&center=true&vCenter=true&width=500&lines=Developer+%26+Designer;Learning+Cyber+Security;Building+modern+web+apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Developer+%26+Designer;Learning+Cyber+Security;Building+modern+web+apps;MMA+%26+Jiu+Jitsu+%F0%9F%A5%8B" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=centersky&label=Profile%20views&color=0e75b6&style=flat" alt="views" />
   <img src="https://img.shields.io/badge/focus-Cyber%20Security-0e75b6?style=flat" alt="focus" />
   <img src="https://img.shields.io/badge/MMA-fighter-red?style=flat" alt="MMA" />
+  <img src="https://img.shields.io/badge/Jiu%20Jitsu-practitioner-blue?style=flat" alt="Jiu Jitsu" />
 </p>
 
 ---
@@ -18,12 +21,13 @@ Right now I'm diving into **cyber security**: pentesting basics, CTFs and buildi
 
 - 🔭 Working on: **AI projects**
 - 🌱 Learning: **web security, networking, Linux**
-- 🥊 Fun fact: I train MMA AND JIU JITSU xd
-- 📫 Contact: via Discord
+- 🥊 Fun fact: I train MMA and Jiu Jitsu
+- 📫 Contact: Discord **YOUR_DISCORD_NAME**
 
 ### 🛠️ Tech stack
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,mysql,mariadb,git,linux" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,mysql,git,linux" alt="stack" />
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
 </p>
 
 ### 🚀 Featured projects
@@ -33,12 +37,12 @@ Right now I'm diving into **cyber security**: pentesting basics, CTFs and buildi
 
 ### 🔐 Cyber Security
 - TryHackMe / HackTheBox
-- CTFS
-- WEB Security
-- APP Security
+- CTFs
+- Web Security
+- App Security
 
 ### 📊 GitHub stats
-<p>
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=centersky&layout=compact&hide_border=true" alt="top languages" />
 </p>
 
@@ -49,3 +53,7 @@ Right now I'm diving into **cyber security**: pentesting basics, CTFs and buildi
   <a href="https://www.youtube.com/@skyyypey"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://www.hackerrank.com/skyyes"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
 </p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0e75b6&height=120&section=footer" alt="footer" />
+</div>
