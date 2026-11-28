@@ -29,7 +29,7 @@ Right now I'm diving into **cyber security**: pentesting basics, CTFs and buildi
 ### 🚀 Featured projects
 | Project | What it does | Stack |
 |---|---|---|
-| [**AICHATINGBOT-1**](https://github.com/centersky/project-1) | AI BOT FOR CHATING | PHP, MySQL, Python, JS |
+| [**AICHATINGBOT-1**] | AI BOT FOR CHATING | PHP, MySQL, Python, JS | NOW ONLY PRIVATE ! |
 
 ### 🔐 Cyber Security
 - TryHackMe / HackTheBox
