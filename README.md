@@ -46,7 +46,6 @@ I focus on building AI-powered products, automating work and finding ways to tur
   <a href="https://gemini.google.com"><img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /></a>
   <a href="https://grok.com"><img src="https://img.shields.io/badge/Grok-FFFFFF?style=for-the-badge&logo=x&logoColor=black" alt="Grok" /></a>
   <a href="https://n8n.io"><img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" /></a>
-  <a href="https://www.canva.com"><img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" /></a>
 </p>
 
 ### 🚀 Featured projects
